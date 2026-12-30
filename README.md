@@ -1,48 +1,33 @@
-# Commerce OS · 面试展示版
+# 跨境经营舱 · Commerce OS
 
-面向独立跨境卖家的移动经营工作台 Demo：用虚构经营数据与真实生活类商品照片，展示商品、销售、库存、货源和补货判断如何被整理进一部手机。
+跨境卖家今天该补哪款货、补多少件？从销售趋势进入补货清单，核对库存与在途商品，再登记补货。
 
-[**在线体验**](https://violetloveai.github.io/commerce-os-interview-demo/) · [**查看图片来源与许可**](https://violetloveai.github.io/commerce-os-interview-demo/image-credits.html)
+[**在线体验**](https://violetloveai.github.io/commerce-os-interview-demo/) · [试算一款餐盘的补货量](https://violetloveai.github.io/commerce-os-interview-demo/#inventory/p000035) · [图片来源与许可](https://violetloveai.github.io/commerce-os-interview-demo/image-credits.html)
 
-![Commerce OS 商品库预览](assets/commerce-os-interview-preview.png)
+![经营总览中的销售趋势、待补货清单和畅销商品](assets/commerce-os-interview-preview.png)
 
-## 展示内容
+## 试用路径
 
-- 335 款虚构生活类商品及配套经营数据
-- 商品库、经营总览、库存、货源与数据导入流程
-- 335 张真实摄影商品图，不含生成式图片
-- 独立的本地存储空间，不读取或写入真实经营版数据
-- 图片来源、作者与许可逐项记录在 `image-sources.json` 和许可页面中
+1. 在经营总览切换销售额和销量，查看峰值日期。畅销榜可切换图片与列表，对比近 30 天和 90 天。
+2. 打开补货清单第一款餐盘。近 30 天销量 23 件，按 1.3 倍向上取整，目标库存为 30 件。
+3. 登记 30 件在途，建议补货量随之降到 0。签收后，库存才会增加。
 
-## 技术实现
+## 数据范围
 
-这是一个无后端依赖的静态 PWA。界面、数据和交互被打包进 `index.html`，商品照片保存在 `product-images/`，Service Worker 提供基础离线访问能力。仓库根目录就是可部署版本，因此可以直接由 GitHub Pages 托管。
-
-演示版与真实经营版使用不同的应用模式和浏览器存储键。演示中的商品名称、销量、金额、库存、供应商及导入记录均为虚构，不包含真实卖家、买家或订单数据。
+335 款商品与 120 天店铺日报为两套独立的模拟数据。商品、销量、金额、库存、货源和导入记录均为虚构。浏览器在本机独立保存改动，演示不访问真实店铺。CSV 导入仅做校验、去重和记录，手动刷新公开汇率需要联网。
 
 ## 本地运行
 
-需要 Python 3：
+直接打开 `index.html`，或在仓库根目录启动静态服务，访问 <http://127.0.0.1:4173/>。
 
 ```bash
 python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-然后访问 <http://127.0.0.1:4173/>。
+演示使用原生 HTML、CSS 和 JavaScript。数据与计算在 `seed.js` 和 `model.js` 中，`sw.js` 缓存应用文件及访问过的商品图片。GitHub Pages 从 `main` 分支根目录发布。
 
-## 项目结构
+## 图片与许可
 
-```text
-.
-├── index.html                  # Demo 主页面
-├── product-images/            # 335 张真实生活类商品照片
-├── image-credits.html         # 可浏览的图片许可页面
-├── image-sources.json         # 每张图片的来源与许可清单
-├── manifest.webmanifest       # PWA 配置
-├── sw.js                      # 离线缓存
-└── assets/                    # README 预览图
-```
+配送车插图与 [36 款商品示意图](studio/assets.json) 由 AI 生成。商品库保留 [335 张原始摄影作品的来源与许可](image-sources.json)，用户上传的商品图优先显示。
 
-## 数据、品牌与许可
-
-本项目是独立作品集演示，不隶属于 Depop、1688 或其关联公司。应用代码采用 MIT License；第三方商品照片不适用 MIT License，应分别遵守 `image-sources.json` 中列出的署名与许可条件。
+本项目是独立作品集演示，不隶属于 Depop、1688 或其关联公司。应用代码采用 [MIT License](LICENSE)。第三方商品照片按各自的署名与许可条件使用。

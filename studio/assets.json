@@ -1,0 +1,366 @@
+{
+  "source": "OpenAI Image Generation",
+  "description": "为跨境经营舱虚构商品生成的示意图。未使用原摄影素材作为生图输入。原摄影图及许可记录仍保留在 product-images 和 image-sources.json 中。",
+  "assets": [
+    {
+      "id": "p000035",
+      "name": "餐盘 · 便携款",
+      "description": "暖橙宽沿奶白陶瓷餐盘",
+      "file": "studio/p000035.webp",
+      "originalFile": "product-images/035-dinner-plate.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 12264
+    },
+    {
+      "id": "p000053",
+      "name": "餐具 · 日常款",
+      "description": "橙柄刀叉勺套装",
+      "file": "studio/p000053.webp",
+      "originalFile": "product-images/053-cutlery-set.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 15978
+    },
+    {
+      "id": "p000118",
+      "name": "盖毯 · 日常款",
+      "description": "鼠尾草绿编织流苏盖毯",
+      "file": "studio/p000118.webp",
+      "originalFile": "product-images/118-throw-blanket.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 33060
+    },
+    {
+      "id": "p000030",
+      "name": "咖啡壶 · 便携款",
+      "description": "银色八角摩卡壶",
+      "file": "studio/p000030.webp",
+      "originalFile": "product-images/030-coffee-pot.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 13058
+    },
+    {
+      "id": "p000105",
+      "name": "香薰蜡烛 · 简约款",
+      "description": "琥珀色玻璃香薰蜡烛",
+      "file": "studio/p000105.webp",
+      "originalFile": "product-images/105-candle.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 12862
+    },
+    {
+      "id": "p000060",
+      "name": "收纳篮 · 便携款",
+      "description": "藤编双提手收纳篮",
+      "file": "studio/p000060.webp",
+      "originalFile": "product-images/060-storage-basket.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 31954
+    },
+    {
+      "id": "p000223",
+      "name": "钢笔 · 组合款",
+      "description": "黑色与栗色金尖钢笔组合",
+      "file": "studio/p000223.webp",
+      "originalFile": "product-images/223-hair-clip.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 15218
+    },
+    {
+      "id": "p000234",
+      "name": "钢笔 · 款式 10",
+      "description": "墨绿金尖钢笔",
+      "file": "studio/p000234.webp",
+      "originalFile": "product-images/234-makeup-brushes.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 14528
+    },
+    {
+      "id": "p000165",
+      "name": "帆布袋 · 日常款",
+      "description": "米白色帆布托特包",
+      "file": "studio/p000165.webp",
+      "originalFile": "product-images/165-canvas-tote.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 17030
+    },
+    {
+      "id": "p000001",
+      "name": "陶瓷马克杯 · 经典款",
+      "description": "象牙白斑点陶瓷马克杯",
+      "file": "studio/p000001.webp",
+      "originalFile": "product-images/001-ceramic-mug.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 12388
+    },
+    {
+      "id": "p000002",
+      "name": "陶瓷马克杯 · 轻巧款",
+      "description": "鼠尾草绿竖纹陶瓷马克杯",
+      "file": "studio/p000002.webp",
+      "originalFile": "product-images/002-ceramic-mug.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 8102
+    },
+    {
+      "id": "p000003",
+      "name": "陶瓷马克杯 · 日常款",
+      "description": "奶白橙条纹陶瓷马克杯",
+      "file": "studio/p000003.webp",
+      "originalFile": "product-images/003-ceramic-mug.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 12156
+    },
+    {
+      "id": "p000004",
+      "name": "陶瓷马克杯 · 简约款",
+      "description": "炭灰磨砂陶瓷马克杯",
+      "file": "studio/p000004.webp",
+      "originalFile": "product-images/004-ceramic-mug.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 8460
+    },
+    {
+      "id": "p000005",
+      "name": "陶瓷马克杯 · 便携款",
+      "description": "陶土橙带盖陶瓷随行杯",
+      "file": "studio/p000005.webp",
+      "originalFile": "product-images/005-ceramic-mug.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 9648
+    },
+    {
+      "id": "p000006",
+      "name": "玻璃杯 · 经典款",
+      "description": "透明竖纹玻璃杯",
+      "file": "studio/p000006.webp",
+      "originalFile": "product-images/006-drinking-glass.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 17390
+    },
+    {
+      "id": "p000007",
+      "name": "玻璃杯 · 轻巧款",
+      "description": "浅琥珀色玻璃杯",
+      "file": "studio/p000007.webp",
+      "originalFile": "product-images/007-drinking-glass.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 11478
+    },
+    {
+      "id": "p000008",
+      "name": "玻璃杯 · 日常款",
+      "description": "浅绿色水波纹玻璃杯",
+      "file": "studio/p000008.webp",
+      "originalFile": "product-images/008-drinking-glass.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 15166
+    },
+    {
+      "id": "p000009",
+      "name": "玻璃杯 · 简约款",
+      "description": "钴蓝厚底透明玻璃杯",
+      "file": "studio/p000009.webp",
+      "originalFile": "product-images/009-drinking-glass.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 11120
+    },
+    {
+      "id": "p000112",
+      "name": "茶壶 · 款式 09",
+      "description": "奶白陶瓷竹提梁茶壶",
+      "file": "studio/p000112.webp",
+      "originalFile": "product-images/112-cushion.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 10608
+    },
+    {
+      "id": "p000107",
+      "name": "茶壶 · 组合款",
+      "description": "鼠尾草绿侧把茶壶与茶杯组合",
+      "file": "studio/p000107.webp",
+      "originalFile": "product-images/107-candle-holder.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 11480
+    },
+    {
+      "id": "p000183",
+      "name": "钱包 · 日常款",
+      "description": "棕色皮革对折钱包",
+      "file": "studio/p000183.webp",
+      "originalFile": "product-images/183-wallet.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 31010
+    },
+    {
+      "id": "p000218",
+      "name": "钢笔 · 升级款",
+      "description": "酒红色金尖钢笔",
+      "file": "studio/p000218.webp",
+      "originalFile": "product-images/218-hair-comb.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 9878
+    },
+    {
+      "id": "p000222",
+      "name": "发夹 · 轻巧款",
+      "description": "琥珀色玳瑁纹发夹",
+      "file": "studio/p000222.webp",
+      "originalFile": "product-images/222-hair-clip.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 18868
+    },
+    {
+      "id": "p000256",
+      "name": "种子包 · 经典款",
+      "description": "向日葵种子包",
+      "file": "studio/p000256.webp",
+      "originalFile": "product-images/256-seed-packet.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 26606
+    },
+    {
+      "id": "p000177",
+      "name": "钥匙扣 · 轻巧款",
+      "description": "黄铜环皮革钥匙扣",
+      "file": "studio/p000177.webp",
+      "originalFile": "product-images/177-keychain.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 15326
+    },
+    {
+      "id": "p000020",
+      "name": "保温瓶 · 便携款",
+      "description": "墨绿提手便携保温瓶",
+      "file": "studio/p000020.webp",
+      "originalFile": "product-images/020-thermos-flask.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 8234
+    },
+    {
+      "id": "p000019",
+      "name": "保温瓶 · 简约款",
+      "description": "奶白简约保温瓶",
+      "file": "studio/p000019.webp",
+      "originalFile": "product-images/019-thermos-flask.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 5092
+    },
+    {
+      "id": "p000010",
+      "name": "玻璃杯 · 便携款",
+      "description": "陶土橙硅胶套随行玻璃杯",
+      "file": "studio/p000010.webp",
+      "originalFile": "product-images/010-drinking-glass.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 13026
+    },
+    {
+      "id": "p000011",
+      "name": "随行水瓶 · 经典款",
+      "description": "竹盖透明随行水瓶",
+      "file": "studio/p000011.webp",
+      "originalFile": "product-images/011-water-bottle.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 8048
+    },
+    {
+      "id": "p000012",
+      "name": "陶瓷马克杯 · 实用款",
+      "description": "芥黄陶瓷马克杯",
+      "file": "studio/p000012.webp",
+      "originalFile": "product-images/012-water-bottle.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 10200
+    },
+    {
+      "id": "p000013",
+      "name": "陶瓷马克杯 · 升级款",
+      "description": "青绿窑变釉陶瓷马克杯",
+      "file": "studio/p000013.webp",
+      "originalFile": "product-images/013-water-bottle.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 17150
+    },
+    {
+      "id": "p000014",
+      "name": "随行水瓶 · 轻巧款",
+      "description": "浅琥珀色挂绳随行水瓶",
+      "file": "studio/p000014.webp",
+      "originalFile": "product-images/014-water-bottle.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 8094
+    },
+    {
+      "id": "p000015",
+      "name": "随行水瓶 · 日常款",
+      "description": "绿色防护套随行水瓶",
+      "file": "studio/p000015.webp",
+      "originalFile": "product-images/015-water-bottle.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 5616
+    },
+    {
+      "id": "p000016",
+      "name": "保温瓶 · 经典款",
+      "description": "拉丝不锈钢经典保温瓶",
+      "file": "studio/p000016.webp",
+      "originalFile": "product-images/016-thermos-flask.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 6642
+    },
+    {
+      "id": "p000017",
+      "name": "保温瓶 · 轻巧款",
+      "description": "珊瑚橙轻巧保温瓶",
+      "file": "studio/p000017.webp",
+      "originalFile": "product-images/017-thermos-flask.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 4010
+    },
+    {
+      "id": "p000018",
+      "name": "保温瓶 · 日常款",
+      "description": "海军蓝金属盖保温瓶",
+      "file": "studio/p000018.webp",
+      "originalFile": "product-images/018-thermos-flask.webp",
+      "width": 414,
+      "height": 414,
+      "bytes": 4086
+    }
+  ]
+}
